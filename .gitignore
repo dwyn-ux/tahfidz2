@@ -1,0 +1,62 @@
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Environment & secrets
+**/.env
+**/.env.backup
+**/.env.*.local
+*.key
+
+# Laravel
+**/storage/*.key
+**/storage/logs/*
+!**/storage/logs/.gitkeep
+**/storage/framework/cache/*
+!**/storage/framework/cache/.gitkeep
+**/storage/framework/sessions/*
+!**/storage/framework/sessions/.gitkeep
+**/storage/framework/views/*
+!**/storage/framework/views/.gitkeep
+**/bootstrap/cache/*
+!**/bootstrap/cache/.gitkeep
+**/public/hot
+**/public/storage
+
+# Uploads (user content)
+**/uploads/**
+!**/uploads/.gitkeep
+public/uploads/**
+!public/uploads/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build / cache / logs
+npm-debug.log
+yarn-error.log
+.phpunit.result.cache
+error_log
+**/*.log
+
+# Archives / local junk
+*.zip
+NOTE
+eeee.md
+
+# Deployment junction / symlink (points to app/public)
+tahfidz.ponpesashiddiq.or.id/
+
+# Accidental recursive nested layout copies
+layout/layout/
+**/layout/layout/
+layout_login/layout_login/
+
+# Homestead / Docker overrides
+Homestead.json
+Homestead.yaml
+docker-compose.override.yml
