@@ -26,9 +26,14 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-        // Bind public path to match cPanel structure
-        $this->app->bind('path.public', function() {
-            return base_path('../tahfidz.ponpesashiddiq.or.id');
+        // Shared hosting: document root is parent of /app (fallback to Laravel public/)
+        $this->app->bind('path.public', function () {
+            $sharedPublic = base_path('..');
+            if (is_file($sharedPublic . DIRECTORY_SEPARATOR . 'index.php')) {
+                return $sharedPublic;
+            }
+
+            return base_path('public');
         });
 
         // Set default string length for old MySQL versions

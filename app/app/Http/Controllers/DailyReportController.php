@@ -48,9 +48,6 @@ class DailyReportController extends Controller
      */
     public function printPdf(Request $request)
     {
-        app()->bind('path.public', function() {
-    return '/home/ponpesa7/public_html';
-});
         $start_date = $request->session()->get('start_date');
         $end_date = $request->session()->get('end_date');
         $class_id = $request->session()->get('class_id');

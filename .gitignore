@@ -12,16 +12,21 @@
 **/storage/*.key
 **/storage/logs/*
 !**/storage/logs/.gitkeep
-**/storage/framework/cache/*
+**/storage/framework/cache/**
 !**/storage/framework/cache/.gitkeep
+!**/storage/framework/cache/data/
+!**/storage/framework/cache/data/.gitkeep
 **/storage/framework/sessions/*
 !**/storage/framework/sessions/.gitkeep
 **/storage/framework/views/*
 !**/storage/framework/views/.gitkeep
+**/storage/debugbar/*
+!**/storage/debugbar/.gitkeep
 **/bootstrap/cache/*
 !**/bootstrap/cache/.gitkeep
 **/public/hot
 **/public/storage
+**/.htaccess.bak
 
 # Uploads (user content)
 **/uploads/**
