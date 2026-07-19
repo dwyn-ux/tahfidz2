@@ -63,7 +63,8 @@
         "github-protocols": ["https"],
         "platform": {
             "php": "8.1.29"
-        }
+        },
+        "platform-check": false
     },
     "extra": {
         "laravel": {
