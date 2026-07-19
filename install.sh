@@ -29,13 +29,15 @@ composer config platform-check false >/dev/null 2>&1 || true
 
 echo "==> composer install"
 # Shared hosting CLI often uses PHP 8.4 while app targets 8.1.
+# Use blanket --ignore-platform-reqs (more compatible across composer versions
+# than --ignore-platform-req=php, which some older composer builds don't fully honor).
 composer install \
   --no-dev \
   --optimize-autoloader \
   --prefer-dist \
   --no-interaction \
   --no-ansi \
-  --ignore-platform-req=php
+  --ignore-platform-reqs
 
 if [ ! -f .env ]; then
   echo "==> copy .env.example -> .env"
