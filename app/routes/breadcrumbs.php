@@ -1,6 +1,6 @@
 
 <?php
-use DaveJamesMiller\Breadcrumbs\Facades\Breadcrumbs;
+use Diglactic\Breadcrumbs\Breadcrumbs;
 use App\Model\Helper\Role;
 
 // Home
